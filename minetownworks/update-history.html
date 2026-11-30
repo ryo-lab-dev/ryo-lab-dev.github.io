@@ -61,6 +61,34 @@
 
     <div class="uh-timeline reveal">
       <div class="uh-item latest" data-l="ja" lang="ja">
+        <span class="uh-badge">v1.1.1 — メニューと設定の見直し</span>
+        <p class="uh-summary">メニューと設定を見やすくし、通知やジェムの木箱を使いやすくしました。</p>
+        <ul class="uh-list">
+          <li><span class="uh-kind uh-kind-chg">変更</span>「クエスト」タブをフッターから外し、メニューの中に移しました。フッターの右端に「メニュー」を置き、押すと、クエスト・町・図鑑・ジェム・持ち物・加速・遊び方・設定を、カードで並べた画面が開きます（ヘッダー右上のハンバーガーは廃止しました）。メニューから開いた画面（ジェム・持ち物など）は、✕ で閉じるとメニューに戻ります。</li>
+          <li><span class="uh-kind uh-kind-chg">変更</span>「町」と「図鑑」を、クエストと同じ、フッターが出たままの 1 つの画面にしました（✕ と、町の画面の中の「図鑑」ボタンは廃止しました。図鑑はメニューから開きます）。</li>
+          <li><span class="uh-kind uh-kind-chg">変更</span>設定画面を作り直しました。項目を 1 行ずつのカードにそろえ、音はオン／オフを切り替えるだけの形にしました。「ほかのゲーム」は、アイコン・名前・紹介文を出す形にしました（件数が多いときは「もっと見る」）。</li>
+          <li><span class="uh-kind uh-kind-chg">変更</span>「〜しました」などの通知を、黒い帯に、右から左へ流す形にしました（採掘・工房の画面は上、ほかの画面はフッターの上）。帯をタップすると、最近の通知のログが開きます。</li>
+          <li><span class="uh-kind uh-kind-chg">変更</span>ジェムの木箱が消えるまでの時間を、90 秒から 10 分に延ばしました（広告を見る時間に余裕を持たせました）。</li>
+          <li><span class="uh-kind uh-kind-chg">変更</span>差し入れの木箱とジェムの木箱を、少し小さくしました（鉱夫と重なりにくくしました）。</li>
+          <li><span class="uh-kind uh-kind-chg">変更</span>階の書き方を、画面上部の「深さ 12階」に合わせて、「N階」にそろえました（例: 「階 50 で解放」→「50階で解放」）。</li>
+          <li><span class="uh-kind uh-kind-fix">修正</span>図鑑の「石炭」の説明に「階 {floor} から出てきます」と出ていたのを、「最初から出てきます」に直しました。</li>
+        </ul>
+      </div>
+      <div class="uh-item latest" data-l="en" lang="en">
+        <span class="uh-badge">v1.1.1 — Menu and Settings Refresh</span>
+        <p class="uh-summary">A clearer menu and Settings, plus easier notices and Gem Crates.</p>
+        <ul class="uh-list">
+          <li><span class="uh-kind uh-kind-chg">Changed</span>The “Quests” tab has moved from the footer into the menu. A “Menu” button now sits at the right end of the footer and opens a card grid for Quests, Town, Codex, Gems, Inventory, Boost, How to play and Settings (the top-right hamburger is gone). Screens opened from the menu (Gems, Inventory, etc.) return to the menu when you close them with ✕.</li>
+          <li><span class="uh-kind uh-kind-chg">Changed</span>“Town” and “Codex” are now single screens like Quests, with the footer still visible (the ✕ and the “Codex” button inside the Town screen are gone; open the Codex from the menu).</li>
+          <li><span class="uh-kind uh-kind-chg">Changed</span>Settings has been rebuilt: every item is now a one-row card, and sound is a simple on/off toggle. “More games” now shows each game’s icon, name and description (with “See more” when there are many).</li>
+          <li><span class="uh-kind uh-kind-chg">Changed</span>Notices such as “… done” now scroll from right to left in a black bar (at the top on the Mine and Workshop screens, above the footer on the others). Tap the bar to see recent notices.</li>
+          <li><span class="uh-kind uh-kind-chg">Changed</span>Gem Crates now stay for 10 minutes instead of 90 seconds, giving you more time to watch an ad.</li>
+          <li><span class="uh-kind uh-kind-chg">Changed</span>Supply Crates and Gem Crates are a little smaller, so they overlap miners less.</li>
+          <li><span class="uh-kind uh-kind-chg">Changed</span>In Japanese, floor labels now read “N階” to match the top bar (e.g. 「階 50で解放」 is now 「50階で解放」). English is unchanged.</li>
+          <li><span class="uh-kind uh-kind-fix">Fixed</span>Fixed the Codex entry for Coal, which showed a raw “floor {floor}” placeholder; it now says it appears from the start.</li>
+        </ul>
+      </div>
+      <div class="uh-item" data-l="ja" lang="ja">
         <span class="uh-badge">v1.1.0 — 町と図鑑</span>
         <p class="uh-summary">町と図鑑が加わり、集める・育てる楽しみが広がりました。</p>
         <ul class="uh-list">
@@ -75,7 +103,7 @@
           <li><span class="uh-kind uh-kind-chg">変更</span>ジェム依頼は、その日の 3 回を納品し終えると、枠ごと消えるようにしました。</li>
         </ul>
       </div>
-      <div class="uh-item latest" data-l="en" lang="en">
+      <div class="uh-item" data-l="en" lang="en">
         <span class="uh-badge">v1.1.0 — Town and Codex</span>
         <p class="uh-summary">A Town and a Codex have been added, widening the fun of collecting and growing.</p>
         <ul class="uh-list">
