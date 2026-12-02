@@ -193,6 +193,21 @@ def check_promo(root: Path) -> list[str]:
     return []
 
 
+def check_asset_stamps() -> list[str]:
+    """CSS / JS の ?v=（内容のハッシュ）が最新か。古ければ scripts/stamp_assets.py の実行を促す。"""
+    import subprocess
+
+    result = subprocess.run(
+        [sys.executable, str(Path(__file__).with_name("stamp_assets.py")), "--check"],
+        capture_output=True, text=True, encoding="utf-8",
+        env={**__import__("os").environ, "PYTHONIOENCODING": "utf-8"},
+    )
+    if result.returncode == 0:
+        return []
+    files = [line for line in result.stdout.splitlines() if line.strip()]
+    return [f"{f}: CSS/JS の ?v= が古い・未付与です（python scripts/stamp_assets.py を実行）" for f in files]
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="sitemap と静的 HTML の整合性を検査します")
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1],
@@ -202,6 +217,7 @@ def main() -> int:
     root = args.root.resolve()
     errors = check_site(root)
     errors.extend(check_promo(root))
+    errors.extend(check_asset_stamps())
     if errors:
         print(f"検査失敗: {len(errors)} 件")
         for error in errors:

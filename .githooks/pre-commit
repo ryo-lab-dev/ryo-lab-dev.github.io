@@ -1,0 +1,6 @@
+#!/bin/sh
+# コミット前に、CSS / JS の ?v=（内容のハッシュ）を最新にして、変わった HTML をコミットに含める。
+# 有効化（clone ごとに 1 回）: git config core.hooksPath .githooks
+files=$(python scripts/stamp_assets.py) || exit 1
+[ -n "$files" ] && echo "$files" | while read -r f; do git add "$f"; done
+exit 0
