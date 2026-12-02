@@ -1,7 +1,75 @@
-:root { --ink:#16182b; --muted:#62677e; --paper:#f8f8fc; --white:#fff; --line:#e4e5ef; --blue:#5b5ce2; --violet:#9366e8; }
-* { box-sizing:border-box; margin:0; }
-body { min-height:100vh; background:linear-gradient(135deg,#faf9ff 0%,#f7f8ff 52%,#f3fcfa 100%); color:var(--ink); font-family:'Noto Sans JP',sans-serif; line-height:1.9; }
-a { color:inherit; }.policy-header { border-bottom:1px solid rgba(228,229,239,.82); background:rgba(255,255,255,.68); backdrop-filter:blur(16px); }.policy-nav { max-width:1100px; height:76px; margin:auto; padding:0 28px; display:flex; align-items:center; justify-content:space-between; }.brand { font:600 1.35rem/1 'Space Grotesk',sans-serif; letter-spacing:-.06em; text-decoration:none; }.brand span { color:var(--violet); }.back-link { color:var(--muted); font-size:.82rem; text-decoration:none; }.back-link span { margin-right:8px; color:var(--blue); }.back-link:hover { color:var(--blue); }
-.policy-main { width:min(100% - 40px,760px); margin:0 auto; padding:92px 0 84px; }.policy-intro { padding:0 0 40px; border-bottom:1px solid var(--line); }.eyebrow { color:var(--violet); font:500 .75rem 'DM Mono',monospace; letter-spacing:.05em; }.policy-intro h1 { margin:13px 0 17px; font-size:clamp(2rem,5vw,3.45rem); letter-spacing:-.06em; line-height:1.25; }.policy-intro > p:not(.eyebrow):not(.updated) { max-width:590px; color:var(--muted); font-size:.94rem; }.updated { display:inline-block; margin-top:24px; padding:5px 10px; border-radius:6px; background:#eef0ff; color:#5556ba; font:.7rem 'DM Mono',monospace; }
-.policy-content { padding-top:43px; }.lead { color:#41465d; font-size:.95rem; line-height:2; }.policy-content section { margin-top:44px; }.policy-content h2 { display:flex; align-items:center; gap:11px; margin-bottom:17px; color:var(--ink); font-size:1.12rem; letter-spacing:-.03em; }.policy-content h2::before { content:''; width:4px; height:1.25em; border-radius:4px; background:linear-gradient(var(--blue),var(--violet)); }.policy-content p { color:#4f556c; font-size:.91rem; line-height:2; }.policy-content p + p { margin-top:17px; }.policy-content a { color:#4e50ce; font-weight:600; text-decoration-color:rgba(78,80,206,.35); text-underline-offset:.2em; }.policy-content a:hover { color:var(--violet); text-decoration-color:currentColor; }.policy-footer { width:min(100% - 40px,1100px); margin:auto; padding:28px 0 40px; border-top:1px solid var(--line); display:flex; justify-content:space-between; align-items:center; }.policy-footer small { color:var(--muted); font:.68rem 'DM Mono',monospace; }
-@media (max-width:600px) { .policy-nav { height:65px; padding:0 20px; }.back-link { font-size:.75rem; }.policy-main { padding:61px 0 64px; }.policy-intro { padding-bottom:32px; }.policy-intro h1 { font-size:2rem; }.policy-content { padding-top:34px; }.policy-content section { margin-top:35px; }.policy-content p,.policy-intro > p:not(.eyebrow):not(.updated) { font-size:.87rem; }.policy-footer { padding:24px 0 30px; }.policy-footer .brand { font-size:1.15rem; } }
+/* Hallmark · v2.0.0 · theme: custom (editorial paper) · genre: editorial · page: privacy-policy / contact (トップと同じトンマナ) */
+/* critique: トップの紙色・墨・朱 1 色に合わせる。読み物は明朝の見出し＋ゴシック本文、フォームは罫線の入力欄。contact.css（各アプリ共通）は触らず、ここで上書きする */
+:root{
+  --paper:#f3eee3; --ink:#1f1b16; --ink-soft:#4d463c; --rule:#cfc6b2; --accent:#b0301c; --accent-ink:#8f2412;
+  --font-head:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --font-body:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;
+  --gutter:clamp(20px,5vw,64px); --measure:1200px;
+  /* contact.css が参照する値を、紙色に合わせて上書きする */
+  --glass-border:var(--ink); --glass-bg:transparent; --primary:var(--accent-ink); --primary-light:var(--accent-ink); --contact-on-primary:var(--paper);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.85;-webkit-font-smoothing:antialiased}
+h1,h2{font-family:var(--font-head);font-weight:700;margin:0;color:var(--ink);text-wrap:balance;overflow-wrap:break-word;min-width:0;line-height:1.35}
+p{margin:0;text-wrap:pretty}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+
+.wrap{max-width:var(--measure);margin-inline:auto;padding-inline:var(--gutter)}
+.policy-header{border-bottom:1px solid var(--rule)}
+.policy-nav{display:flex;align-items:center;justify-content:space-between;padding-block:16px}
+.brand{white-space:nowrap;font-family:var(--font-head);font-weight:700;font-size:1.25rem;text-decoration:none;letter-spacing:.01em}
+.nav-links{display:flex;gap:20px;font-size:.88rem}
+.nav-links a{white-space:nowrap;text-decoration:none;padding-block:8px;border-bottom:1px solid transparent}
+.nav-links a:hover{border-bottom-color:var(--accent)}
+
+.policy-main{max-width:760px;margin-inline:auto;padding:clamp(40px,7vw,80px) var(--gutter) clamp(56px,8vw,96px)}
+.policy-intro{padding-bottom:32px;border-bottom:1px solid var(--ink)}
+.policy-intro h1{font-size:clamp(1.8rem,4.4vw,2.7rem);line-height:1.4}
+.policy-intro > p:not(.updated){margin-top:16px;color:var(--ink-soft);max-width:34em}
+.updated{margin-top:16px;font-size:.85rem;color:var(--ink-soft)}
+
+.policy-content{padding-top:32px}
+.lead{color:var(--ink-soft)}
+.policy-content section{margin-top:44px;padding-top:24px;border-top:1px solid var(--rule)}
+.policy-content h2{font-size:1.25rem;margin-bottom:12px}
+.policy-content p{color:var(--ink-soft)}
+.policy-content p + p{margin-top:16px}
+.policy-content a{color:var(--ink);font-weight:500;text-decoration-color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.28em}
+.policy-content a:hover{color:var(--accent-ink)}
+
+.policy-footer{border-top:1px solid var(--ink);padding-block:28px 40px;font-size:.9rem}
+.foot{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:baseline;justify-content:space-between}
+.foot nav{display:flex;flex-wrap:wrap;gap:4px 24px}
+.foot nav a{padding-block:8px;text-decoration:none}
+.foot nav a:hover{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:.28em}
+.foot small{color:var(--ink-soft)}
+
+/* お問い合わせフォーム（contact.css の後に読み込む） */
+.contact-wrap{width:100%;margin:40px 0 0}
+.contact-form{padding:0;border:0;border-radius:0;background:transparent;gap:24px}
+.contact-field label{font-size:.95rem;font-weight:700}
+.contact-badge{border-radius:2px;font-weight:500;opacity:1;color:var(--ink-soft)}
+.contact-badge.is-required{border-color:var(--accent);color:var(--accent-ink)}
+.contact-form input,.contact-form select,.contact-form textarea{border:1px solid var(--ink);border-radius:2px;background:#fbf8f1;color:var(--ink)}
+.contact-form input[readonly]{font-family:inherit;opacity:1;color:var(--ink-soft)}
+.contact-form input:focus-visible,.contact-form select:focus-visible,.contact-form textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-color:var(--ink)}
+.contact-hint,.contact-note{color:var(--ink-soft);opacity:1}
+.contact-note a{text-decoration-color:var(--accent);text-underline-offset:.28em}
+.contact-submit{border-radius:2px;background:var(--ink);color:var(--paper);transition:background-color .15s,transform .15s}
+.contact-submit:hover:not(:disabled){background:var(--accent-ink);transform:none}
+.contact-submit:active:not(:disabled){transform:translateY(1px)}
+.contact-status.is-error{color:var(--accent-ink)}
+.contact-done{border:1px solid var(--ink);border-radius:2px;background:transparent}
+.contact-noscript{border-radius:2px}
+
+@media (max-width:480px){
+  .nav-links a:not(:last-child){display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .contact-submit{transition:none}
+}

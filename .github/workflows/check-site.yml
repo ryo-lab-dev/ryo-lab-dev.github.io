@@ -5,6 +5,8 @@ on:
   pull_request:
     paths:
       - "**/*.html"
+      - "assets/css/**"
+      - "assets/js/**"
       - "sitemap.xml"
       - "scripts/**"
       - ".github/workflows/check-site.yml"
