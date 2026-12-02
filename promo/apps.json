@@ -7,7 +7,7 @@
       "id": "towerclimb",
       "name": "タワクライム",
       "category": "game",
-      "priority": 10,
+      "priority": 50,
       "tagline": "勇者が無限の塔を自動で登る放置 RPG。毎日の「今日の塔」で全員が同じ条件に挑める。",
       "icon": "https://ryo-lab.dev/assets/towerclimb/icon.png",
       "android": {
@@ -23,7 +23,7 @@
       "id": "pickandblade",
       "name": "ツルハシとツルギ",
       "category": "game",
-      "priority": 20,
+      "priority": 40,
       "tagline": "炭鉱とダンジョンの 2 人が、鍛冶屋で装備を作って互いを強くする放置 RPG。",
       "icon": "https://ryo-lab.dev/assets/pickandblade/icon.png",
       "android": {
@@ -54,7 +54,7 @@
       "id": "tsuridayori",
       "name": "釣りだより",
       "category": "game",
-      "priority": 50,
+      "priority": 20,
       "tagline": "ポロが釣り糸を垂らし、釣れた魚が図鑑に集まる釣り × RPG。",
       "icon": "https://ryo-lab.dev/assets/tsuridayori/icon.png",
       "android": {
@@ -69,7 +69,7 @@
       "id": "polomusubi",
       "name": "ポロとむすびの迷宮",
       "category": "game",
-      "priority": 60,
+      "priority": 10,
       "tagline": "魔獣を仲間にして「結び」で強くする、テイミング × コマンド RPG。",
       "android": {
         "status": "released",
@@ -83,7 +83,7 @@
       "id": "starpuzzle",
       "name": "StarPuzzle",
       "category": "game",
-      "priority": 40,
+      "priority": 60,
       "tagline": "推理だけで解ける★パズル。当て推量なしのロジックパズル。",
       "icon": "https://ryo-lab.dev/assets/starpuzzle/icon.png",
       "android": {
