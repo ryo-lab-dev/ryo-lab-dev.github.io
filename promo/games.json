@@ -4,54 +4,12 @@
   "inlineLimit": 5,
   "games": [
     {
-      "id": "towerclimb",
-      "name": "タワクライム",
-      "tagline": "勇者が無限の塔を自動で登る放置 RPG。毎日の「今日の塔」で全員が同じ条件に挑める。",
-      "icon": "https://ryo-lab.dev/assets/towerclimb/icon.png",
+      "id": "polomusubi",
+      "name": "ポロとむすびの迷宮",
+      "tagline": "魔獣を仲間にして「結び」で強くする、テイミング × コマンド RPG。",
       "android": {
         "status": "released",
-        "url": "https://play.google.com/store/apps/details?id=com.ryolab.towerclimb"
-      },
-      "ios": {
-        "status": "released",
-        "url": "https://apps.apple.com/jp/app/id6829675556"
-      }
-    },
-    {
-      "id": "pickandblade",
-      "name": "ツルハシとツルギ",
-      "tagline": "炭鉱とダンジョンの 2 人が、鍛冶屋で装備を作って互いを強くする放置 RPG。",
-      "icon": "https://ryo-lab.dev/assets/pickandblade/icon.png",
-      "android": {
-        "status": "released",
-        "url": "https://play.google.com/store/apps/details?id=com.ryolab.pickandblade"
-      },
-      "ios": {
-        "status": "released",
-        "url": "https://apps.apple.com/jp/app/id6838653335"
-      }
-    },
-    {
-      "id": "minetownworks",
-      "name": "鉱山町の工房",
-      "tagline": "鉱夫が掘り、街で加工してツルハシを作る放置ゲーム。ドット絵の鉱山町を育てよう。",
-      "icon": "https://ryo-lab.dev/assets/minetownworks/icon.png",
-      "android": {
-        "status": "released",
-        "url": "https://play.google.com/store/apps/details?id=com.ryolab.mine_town_works"
-      },
-      "ios": {
-        "status": "hidden"
-      }
-    },
-    {
-      "id": "starpuzzle",
-      "name": "StarPuzzle",
-      "tagline": "推理だけで解ける★パズル。当て推量なしのロジックパズル。",
-      "icon": "https://ryo-lab.dev/assets/starpuzzle/icon.png",
-      "android": {
-        "status": "released",
-        "url": "https://play.google.com/store/apps/details?id=dev.ryolab.star_puzzle"
+        "url": "https://play.google.com/store/apps/details?id=com.ryolab.polomusubi"
       },
       "ios": {
         "status": "hidden"
@@ -71,12 +29,54 @@
       }
     },
     {
-      "id": "polomusubi",
-      "name": "ポロとむすびの迷宮",
-      "tagline": "魔獣を仲間にして「結び」で強くする、テイミング × コマンド RPG。",
+      "id": "minetownworks",
+      "name": "鉱山町の工房",
+      "tagline": "鉱夫が掘り、街で加工してツルハシを作る放置ゲーム。ドット絵の鉱山町を育てよう。",
+      "icon": "https://ryo-lab.dev/assets/minetownworks/icon.png",
       "android": {
         "status": "released",
-        "url": "https://play.google.com/store/apps/details?id=com.ryolab.polomusubi"
+        "url": "https://play.google.com/store/apps/details?id=com.ryolab.mine_town_works"
+      },
+      "ios": {
+        "status": "hidden"
+      }
+    },
+    {
+      "id": "pickandblade",
+      "name": "ツルハシとツルギ",
+      "tagline": "炭鉱とダンジョンの 2 人が、鍛冶屋で装備を作って互いを強くする放置 RPG。",
+      "icon": "https://ryo-lab.dev/assets/pickandblade/icon.png",
+      "android": {
+        "status": "released",
+        "url": "https://play.google.com/store/apps/details?id=com.ryolab.pickandblade"
+      },
+      "ios": {
+        "status": "released",
+        "url": "https://apps.apple.com/jp/app/id6838653335"
+      }
+    },
+    {
+      "id": "towerclimb",
+      "name": "タワクライム",
+      "tagline": "勇者が無限の塔を自動で登る放置 RPG。毎日の「今日の塔」で全員が同じ条件に挑める。",
+      "icon": "https://ryo-lab.dev/assets/towerclimb/icon.png",
+      "android": {
+        "status": "released",
+        "url": "https://play.google.com/store/apps/details?id=com.ryolab.towerclimb"
+      },
+      "ios": {
+        "status": "released",
+        "url": "https://apps.apple.com/jp/app/id6829675556"
+      }
+    },
+    {
+      "id": "starpuzzle",
+      "name": "StarPuzzle",
+      "tagline": "推理だけで解ける★パズル。当て推量なしのロジックパズル。",
+      "icon": "https://ryo-lab.dev/assets/starpuzzle/icon.png",
+      "android": {
+        "status": "released",
+        "url": "https://play.google.com/store/apps/details?id=dev.ryolab.star_puzzle"
       },
       "ios": {
         "status": "hidden"
