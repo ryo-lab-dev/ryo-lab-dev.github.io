@@ -63,7 +63,8 @@
       "tagline": "ポロが釣り糸を垂らし、釣れた魚が図鑑に集まる釣り × RPG。",
       "icon": "https://ryo-lab.dev/assets/tsuridayori/icon.png",
       "android": {
-        "status": "hidden"
+        "status": "released",
+        "url": "https://play.google.com/store/apps/details?id=com.ryolab.tsuridayori"
       },
       "ios": {
         "status": "hidden"
@@ -74,7 +75,8 @@
       "name": "ポロとむすびの迷宮",
       "tagline": "魔獣を仲間にして「結び」で強くする、テイミング × コマンド RPG。",
       "android": {
-        "status": "hidden"
+        "status": "released",
+        "url": "https://play.google.com/store/apps/details?id=com.ryolab.polomusubi"
       },
       "ios": {
         "status": "hidden"
