@@ -47,3 +47,32 @@
 表示するゲーム（自分を除く）が `inlineLimit` 本以下なら設定画面に直接並べ、**超えたら**「ほかのゲーム」の子ページ（1 行の入口）に切り替わる。既定は 5。変えるときは games.json の `inlineLimit` を直す（アプリの更新は不要。この項目を知らない古いアプリは 5 のまま）。
 
 読み込みに失敗したとき（オフラインなど）や形式が不正なときは、画面ごと出さない。形式を変えるときは `version` を上げ、古いアプリでも壊れないようにする（新しい項目は任意にする）。
+
+---
+# notices.json（アプリ内お知らせのポップアップ。2026-12-04〜）
+
+新作の公開などを、アプリの起動時に**1 回だけ**ポップアップで知らせる。仕組みと使い方は OriginalApp の `docs/knowledge/35-mailbox-and-in-app-notice.md`。
+
+```json
+{
+  "version": 1,
+  "notices": [
+    {
+      "id": "2026-12-polomusubi-release",
+      "title": "新作「ポロとむすびの迷宮」を配信しました",
+      "body": "魔獣を仲間にして、結びで強くするテイミング RPG です。",
+      "url": "https://play.google.com/store/apps/details?id=com.ryolab.polomusubi",
+      "buttonLabel": "ストアで見る",
+      "from": "2026-12-10",
+      "until": "2026-12-31",
+      "apps": ["towerclimb", "pickandblade", "minetownworks"],
+      "platforms": ["android"]
+    }
+  ]
+}
+```
+
+- `id` は固定。**同じ `id` は端末ごとに 1 回しか出ない**（文面を直して出し直すときは、新しい `id` にする）。
+- `from` / `until`（任意・日付・含む）、`apps`（任意。無ければ全アプリ）、`platforms`（任意。`android` / `ios`）。
+- 新作を「ほかのゲーム」で目立たせるときは、`apps.json` の該当の行に `"newUntil": "YYYY-MM-DD"` を足す（NEW バッジ。ジェム・コインを持つゲームでは、タップで 1 回だけ少額の報酬）。
+- 配信前に**必ず**、公開済みのストアの URL か確認する（未公開の URL を出さない）。
