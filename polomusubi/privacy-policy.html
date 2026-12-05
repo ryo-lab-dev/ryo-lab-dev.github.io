@@ -57,7 +57,7 @@
   <div class="doc-header reveal">
     <p class="doc-tag">Legal</p>
     <h1 class="doc-title">プライバシーポリシー</h1>
-    <p class="doc-updated">最終更新日: 2026年11月28日</p>
+    <p class="doc-updated">最終更新日: 2026年12月6日</p>
   </div>
 
   <p style="color:var(--text-sub);font-size:0.9rem;margin-bottom:2.5rem;" class="reveal">
@@ -80,6 +80,13 @@
       <li>アプリ内課金（買い切り）は、Google Play が処理します。<strong>運営者は、氏名・住所・カード番号などの支払いの情報を受け取りません</strong>。</li>
       <li>アプリは、二重に付与しないために、<strong>購入の注文 ID</strong> を、ゲームのデータに記録します（ログインしているときは、クラウドに保存するデータにも含まれます）。</li>
     </ul>
+    <h3>サポートと運営からの贈り物に関する情報</h3>
+    <ul>
+      <li><strong>匿名でのサインイン</strong>: 本アプリは、起動時に、Google ログインとは別に、<strong>匿名で Firebase にサインイン</strong>します（画面には何も出ません）。メールアドレスや表示名は使いません。</li>
+      <li><strong>サポート ID</strong>: アプリが作るランダムな ID（<code>p-</code> ＋ 16 桁）と、匿名の ID との対応を、Cloud Firestore に保存します。お問い合わせのとき、運営者が贈り物の宛先を探すためだけに使います。</li>
+      <li><strong>購入の流れの記録</strong>: 購入の不具合に対応するために、匿名の ID・サポート ID・商品 ID・注文 ID・購入の状態・端末の種類・アプリの版・時刻を、Cloud Firestore に記録します。<strong>3 年を目安に保存し、期限を過ぎたものを削除します</strong>。この記録は、運営者が不具合に対応するときにだけ使い、利用者ご自身は、アプリから読み返せません。</li>
+      <li><strong>運営からの贈り物（メールボックス）</strong>: 購入の不具合の補填やイベントの配布のために、運営者からの贈り物を、アプリが読み込みます。</li>
+    </ul>
     <h3>自動的に取得される情報</h3>
     <ul>
       <li><strong>広告 ID・端末の情報・おおよその地域（IP アドレスから推定）</strong>: 広告の配信と計測のために、Google AdMob が取得します。</li>
@@ -97,6 +104,7 @@
       <li>ゲームの機能の提供（進み具合の保存・購入した商品の反映・別の端末への引き継ぎ）。</li>
       <li>広告の配信。</li>
       <li>不具合の調査と、アプリの改善（利用状況）。</li>
+      <li>購入の不具合への対応と、運営者からの贈り物の送付（サポート）。</li>
       <li>お問い合わせへの対応。</li>
     </ul>
   </div>
@@ -114,8 +122,8 @@
         <tbody>
           <tr><td>Google AdMob</td><td>広告 ID・端末の情報・おおよその地域</td><td>広告の配信・計測</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td></tr>
           <tr><td>Google Play（課金）</td><td>購入の情報</td><td>課金の処理</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td></tr>
-          <tr><td>Firebase Authentication（Google LLC）</td><td>メールアドレス・表示名・ユーザー ID（ログイン時のみ）</td><td>ログインの認証</td><td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></td></tr>
-          <tr><td>Cloud Firestore（Google LLC）</td><td>ゲームのデータ・購入の注文 ID（ログイン時のみ。東京のリージョン）</td><td>引き継ぎ・端末間の同期（クラウド保存）</td><td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></td></tr>
+          <tr><td>Firebase Authentication（Google LLC）</td><td>メールアドレス・表示名・ユーザー ID（Google ログイン時）。匿名の ID（起動時。メールアドレスなどは含まない）</td><td>ログインの認証・サポート（匿名のサインイン）</td><td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></td></tr>
+          <tr><td>Cloud Firestore（Google LLC）</td><td>ゲームのデータ・購入の注文 ID（ログイン時のみ）。サポート ID と匿名の ID の対応・購入の流れの記録（3 年を目安に保存）・運営からの贈り物（すべての利用者。東京のリージョン）</td><td>引き継ぎ・端末間の同期（クラウド保存）。購入の不具合への対応・贈り物の送付（サポート）</td><td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></td></tr>
           <tr><td>Firebase Analytics（Google LLC）</td><td>利用状況の統計</td><td>アプリの改善</td><td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></td></tr>
         </tbody>
       </table>
@@ -196,7 +204,7 @@
   <div class="doc-header reveal">
     <p class="doc-tag">Legal</p>
     <h1 class="doc-title">Privacy Policy</h1>
-    <p class="doc-updated">Last updated: November 28, 2026</p>
+    <p class="doc-updated">Last updated: December 6, 2026</p>
   </div>
 
   <p style="color:var(--text-sub);font-size:0.9rem;margin-bottom:2.5rem;" class="reveal">
@@ -219,6 +227,13 @@
       <li>In-app purchases (one-time purchases) are processed by Google Play. <strong>We do not receive payment information such as your name, address or card number.</strong></li>
       <li>To prevent granting an item twice, the App records the <strong>order ID</strong> of your purchases in your game data (when you are signed in, it is also included in the data saved to the cloud).</li>
     </ul>
+    <h3>Support and gifts from the operator</h3>
+    <ul>
+      <li><strong>Anonymous sign-in</strong>: when launched, the App <strong>signs in to Firebase anonymously</strong>, separately from Google sign-in (nothing is shown on screen). No email address or display name is used.</li>
+      <li><strong>Support ID</strong>: we store, in Cloud Firestore, a random ID created by the App (<code>p-</code> followed by 16 characters) and its link to the anonymous ID. It is used only so that, when you contact us, we can find where to send a gift.</li>
+      <li><strong>Purchase-flow log</strong>: to deal with purchase problems, we record in Cloud Firestore the anonymous ID, support ID, product ID, order ID, purchase status, device type, app version and time. <strong>We keep it for about 3 years and delete entries once that period has passed.</strong> It is used only when we handle a purchase problem, and you cannot read it back in the App.</li>
+      <li><strong>Gifts from the operator (mailbox)</strong>: the App loads gifts from us, which we send to make up for purchase problems or to distribute event rewards.</li>
+    </ul>
     <h3>Information collected automatically</h3>
     <ul>
       <li><strong>Advertising ID, device information and approximate region (estimated from your IP address)</strong>: collected by Google AdMob to serve and measure ads.</li>
@@ -236,6 +251,7 @@
       <li>To provide game features (saving your progress, reflecting purchases, and moving to another device).</li>
       <li>To serve ads.</li>
       <li>To investigate problems and improve the App (usage).</li>
+      <li>To handle purchase problems and send gifts from us (support).</li>
       <li>To respond to your inquiries.</li>
     </ul>
   </div>
@@ -253,8 +269,8 @@
         <tbody>
           <tr><td>Google AdMob</td><td>Advertising ID, device information, approximate region</td><td>Serving and measuring ads</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td></tr>
           <tr><td>Google Play (billing)</td><td>Purchase information</td><td>Processing purchases</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td></tr>
-          <tr><td>Firebase Authentication (Google LLC)</td><td>Email address, display name, user ID (only when signed in)</td><td>Authenticating sign-in</td><td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></td></tr>
-          <tr><td>Cloud Firestore (Google LLC)</td><td>Game data and purchase order IDs (only when signed in; Tokyo region)</td><td>Transfer and sync between devices (cloud save)</td><td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></td></tr>
+          <tr><td>Firebase Authentication (Google LLC)</td><td>Email address, display name, user ID (when signed in with Google). An anonymous ID (at launch; contains no email address or similar)</td><td>Authenticating sign-in; support (anonymous sign-in)</td><td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></td></tr>
+          <tr><td>Cloud Firestore (Google LLC)</td><td>Game data and purchase order IDs (only when signed in). Link between support ID and anonymous ID, purchase-flow log (kept about 3 years), gifts from the operator (all users; Tokyo region)</td><td>Transfer and sync between devices (cloud save). Handling purchase problems and sending gifts (support)</td><td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></td></tr>
           <tr><td>Firebase Analytics (Google LLC)</td><td>Usage statistics</td><td>Improving the App</td><td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></td></tr>
         </tbody>
       </table>
