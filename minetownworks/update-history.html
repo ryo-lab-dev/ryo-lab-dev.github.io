@@ -61,13 +61,43 @@
 
     <div class="uh-timeline reveal">
       <div class="uh-item latest" data-l="ja" lang="ja">
+        <span class="uh-badge">v1.2.0 — 鉱夫の強さの見える化と、留守中の報酬の下限</span>
+        <p class="uh-summary">鉱夫の本当の強さが見やすくなり、留守中の報酬にも下限ができました。</p>
+        <ul class="uh-list">
+          <li><span class="uh-kind uh-kind-chg">変更</span>鉱夫タブの「掘る力」「振る速さ」「歩く速さ」を、装備だけでなく、通常強化・永続強化・鍛造所の職人・仲間・ポロの絆まで含めた値（実際に掘るときの値）で出すようにしました。詳細の表には「素 → 装備込み → 補正込み」の 3 列を出します。並べ替えも補正込みの値で行います。</li>
+          <li><span class="uh-kind uh-kind-add">追加</span>調査ルーペで、タップ 1 回の力と、その内訳（基本・タップ強化・タップ増幅）も見られるようにしました。</li>
+          <li><span class="uh-kind uh-kind-chg">変更</span>調査ルーペの内訳を、鉱夫ごとにタップで開閉できるようにしました（はじめは閉じています）。</li>
+          <li><span class="uh-kind uh-kind-chg">変更</span>永続強化の「素材を残す」を、Lv20（素材が 100% 残る）まで上げられるようにしました。Lv10（50%）を超えると、必要な記録が大きく増えます（Lv10 → 11 は 22 個、Lv19 → 20 は 220 個）。</li>
+          <li><span class="uh-kind uh-kind-chg">変更</span>留守中の報酬に下限を設けました。階が進んで詰まっているときでも、閉じている間に受け取るコイン・鉱石が、起動中の稼ぎの約 25% より少なくならなくなります（最大 8 時間・広告で 2 倍はこれまでどおりです）。</li>
+          <li><span class="uh-kind uh-kind-chg">変更</span>工房（製錬所）の見出しの右に、石炭の所持数を常に出すようにしました。</li>
+          <li><span class="uh-kind uh-kind-chg">変更</span>製錬所・鍛造所の「作る数」を、画面の上に固定しました。一覧をスクロールすると 1 行に縮み、いつでも数を変えられます。</li>
+          <li><span class="uh-kind uh-kind-add">追加</span>「通常強化」「クエスト」「設定」の画面の下（リストの最後）に、広告を表示する場所を追加しました（「広告」と書いた枠。強化ボタンなどの操作する部品からは離してあります）。広告なしパスを持っている人には出ません。</li>
+          <li><span class="uh-kind uh-kind-fix">修正</span>広告を見たあとに、アプリへ戻る通知が遅れて届いても、留守中の報告が出たり、受け取った報酬が上書きされたりしないようにしました。</li>
+        </ul>
+      </div>
+      <div class="uh-item latest" data-l="en" lang="en">
+        <span class="uh-badge">v1.2.0 — Clearer Miner Stats and an Offline Reward Floor</span>
+        <p class="uh-summary">Your miners’ real strength is easier to see, and offline rewards now have a floor.</p>
+        <ul class="uh-list">
+          <li><span class="uh-kind uh-kind-chg">Changed</span>The Miner tab now shows Mining Power, Swing Speed and Walk Speed with every bonus included (equipment, regular and permanent upgrades, Forge craftsmen, companions and Polo’s bond), i.e. the real in-game values. The detail table has three columns: Base → With equipment → With bonuses. Sorting also uses the bonus-included values.</li>
+          <li><span class="uh-kind uh-kind-add">New</span>The Survey Loupe now shows the power of one tap and its breakdown (base, tap upgrade, tap amp).</li>
+          <li><span class="uh-kind uh-kind-chg">Changed</span>The Loupe breakdown can now be expanded and collapsed per miner (collapsed by default).</li>
+          <li><span class="uh-kind uh-kind-chg">Changed</span>The permanent upgrade “Keep Materials” can now go up to Lv20 (100% of materials kept). Past Lv10 (50%), the records needed rise sharply (22 for Lv10 → 11, 220 for Lv19 → 20).</li>
+          <li><span class="uh-kind uh-kind-chg">Changed</span>Offline rewards now have a floor. Even when you are stuck on a deeper floor, the coins and ore you collect while the app is closed no longer fall below about 25% of what you earn while playing (up to 8 hours, and the ad-based 2× works as before).</li>
+          <li><span class="uh-kind uh-kind-chg">Changed</span>The Smelter header now always shows how much Coal you have.</li>
+          <li><span class="uh-kind uh-kind-chg">Changed</span>The “craft amount” in the Smelter and Forge is now pinned at the top. It shrinks to one row as you scroll the list, so you can change it at any time.</li>
+          <li><span class="uh-kind uh-kind-add">New</span>Added an ad space at the bottom of the Regular Upgrades, Quests and Settings screens (a box labeled “Ad”, kept away from buttons you press). It is not shown if you have the Ad-Free Pass.</li>
+          <li><span class="uh-kind uh-kind-fix">Fixed</span>Fixed an issue where, if the return-to-app notification arrived late after watching an ad, the offline report could appear or a reward you had just received could be overwritten.</li>
+        </ul>
+      </div>
+      <div class="uh-item" data-l="ja" lang="ja">
         <span class="uh-badge">v1.1.2 — 最初の案内の見直し</span>
         <p class="uh-summary">最初の案内に、閉じていても進むことと、毎日開く楽しみの説明を足しました。</p>
         <ul class="uh-list">
           <li><span class="uh-kind uh-kind-add">追加</span>最初の案内に、「アプリを閉じている間も鉱夫が掘り続けます（最大 8 時間）」「また開くと、留守中の戦果を受け取れます」「毎日開くと、ログインスタンプがたまります」の説明を 1 ページ足しました。</li>
         </ul>
       </div>
-      <div class="uh-item latest" data-l="en" lang="en">
+      <div class="uh-item" data-l="en" lang="en">
         <span class="uh-badge">v1.1.2 — First-Time Guide Update</span>
         <p class="uh-summary">The first-time guide now explains that the game keeps going while closed, and why to open it daily.</p>
         <ul class="uh-list">
