@@ -13,3 +13,5 @@ docs/superpowers/
 _worker/**/node_modules/
 _worker/**/.wrangler/
 _worker/**/.dev.vars
+.claude/
+skills-lock.json
